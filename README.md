@@ -1,16 +1,14 @@
-## Hi there 👋
+# S&T
 
-<!--
-**scienceforall-22-glitch/scienceforall-22-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Research papers and preprints. Website: https://scienceforall-22-glitch.github.io/
 
-Here are some ideas to get you started:
+## Latest preprint
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Phytochemical Profile and Curative Hepatoprotective Activity of the Aqueous Leaf Extract of *Greenwayodendron suaveolens* (Annonaceae) in a Rat Model of Carbon Tetrachloride-Induced Hepatic Cytolysis**
+
+Mushila LM, Modia GM, Kandhe CG, Musuyu DM, Kaba IE (2026). Preprint, Research Square. Licensed CC BY 4.0.
+
+- DOI: https://doi.org/10.21203/rs.3.rs-11941544/v1
+- Full text (PDF) at Research Square: https://www.researchsquare.com/article/rs-11941544/latest.pdf
+- Paper page with abstract and references: https://scienceforall-22-glitch.github.io/greenwayodendron-hepatoprotective/
+- Europe PMC: https://europepmc.org/article/PPR/PPR1384656
